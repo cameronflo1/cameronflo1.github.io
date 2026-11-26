@@ -37,7 +37,7 @@ library(tidyverse)
 
 ```{r}
 heartraw <- read.csv( #Only run this code chunk one time. 
-   "data/processed.cleveland.data",
+   "PublicData/processed.cleveland.data",
   header = FALSE,
   na.strings = "?"
 )
@@ -113,7 +113,7 @@ TestData <- heart|>
 glimpse(TestData)
 ```
 
-Here is a visualization of both Disease and No Disease cholesterol levels for both sexes. 
+Here is a visualization of both Disease and No Disease cholesterol levels for both sexes.
 
 ```{r}
 heart|>
