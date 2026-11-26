@@ -1,0 +1,9 @@
+---
+title: "projects"
+format: html
+editor: visual
+---
+
+## My Projects
+
+A collection of my work in statistical analysis, data analytics, and software development.

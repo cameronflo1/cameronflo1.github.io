@@ -1,0 +1,11 @@
+---
+title: "contact"
+format: html
+editor: visual
+---
+
+## Professional Inquiries
+
+Open to internship opportunities, analytical projects, and professional collaboration.
+
+[GitHub](https://github.com/cameronflo1)

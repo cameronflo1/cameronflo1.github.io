@@ -1,0 +1,27 @@
+project:
+  type: website
+
+website:
+  title: "Cameron Flores"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/cameronflo1
+
+format:
+  html:
+    theme: default
+    css: styles.css
+    toc: false
+
+
+
