@@ -1,7 +1,11 @@
 ---
-title: "Heart Disease Data Project"
-subtitle: "Group 11"
-format: pdf
+title: "Cholesterol and Heart Disease"
+description: "A statistical investigation into the relationship between cholesterol levels and heart disease."
+format:
+  html:
+    code-fold: true
+    code-tools: true
+    toc: true
 author: Grayson Ehm & Cameron Flores
 bibliography: references.bib
 ---

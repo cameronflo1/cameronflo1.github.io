@@ -1,9 +1,21 @@
 ---
-title: "projects"
-format: html
-editor: visual
+title: "Projects"
 ---
 
-## My Projects
+## Statistical Analysis
 
-A collection of my work in statistical analysis, data analytics, and software development.
+### Cholesterol and Heart Disease
+
+A statistical investigation into the relationship between cholesterol levels and heart disease.
+
+**Tools:** R, RStudio, Quarto
+
+**Methods:** Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.
+
+[View Full Analysis](projects/heart-disease/index.qmd)
+
+## Software Development
+
+### XILAB
+
+An independent soccer analytics and player recruitment platform currently under development.

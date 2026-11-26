@@ -9,9 +9,9 @@
   {
     "objectID": "projects.html",
     "href": "projects.html",
-    "title": "projects",
+    "title": "Projects",
     "section": "",
-    "text": "A collection of my work in statistical analysis, data analytics, and software development."
+    "text": "A statistical investigation into the relationship between cholesterol levels and heart disease.\nTools: R, RStudio, Quarto\nMethods: Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.\nView Full Analysis"
   },
   {
     "objectID": "projects.html#my-projects",
@@ -40,5 +40,19 @@
     "title": "Cameron Flores | Analytics Portfolio",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "projects.html#statistical-analysis",
+    "href": "projects.html#statistical-analysis",
+    "title": "Projects",
+    "section": "",
+    "text": "A statistical investigation into the relationship between cholesterol levels and heart disease.\nTools: R, RStudio, Quarto\nMethods: Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.\nView Full Analysis"
+  },
+  {
+    "objectID": "projects.html#software-development",
+    "href": "projects.html#software-development",
+    "title": "Projects",
+    "section": "Software Development",
+    "text": "Software Development\n\nXILAB\nAn independent soccer analytics and player recruitment platform currently under development."
   }
 ]
