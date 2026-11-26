@@ -1,0 +1,20 @@
+
+@misc{andrasjanosi1989,
+	title = {Heart Disease},
+	author = {Andras Janosi, William Steinbrunn},
+	year = {1989},
+	date = {1989},
+	publisher = {UCI Machine Learning Repository},
+	doi = {10.24432/C52P4X},
+	url = {https://archive.ics.uci.edu/dataset/45}
+}
+@article{detrano1989international,
+  author  = {Detrano, R. and others},
+  title   = {International Application of a New Probability Algorithm for the Diagnosis of Coronary Artery Disease},
+  journal = {The American Journal of Cardiology},
+  volume   = {64},
+  number   = {5},
+  pages    = {304--310},
+  year     = {1989},
+  doi      = {10.1016/0002-9149(89)90524-9}
+}
