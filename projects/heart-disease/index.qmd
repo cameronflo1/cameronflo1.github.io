@@ -1,0 +1,181 @@
+---
+title: "Heart Disease Data Project"
+subtitle: "Group 11"
+format: pdf
+author: Grayson Ehm & Cameron Flores
+bibliography: references.bib
+---
+
+## Introduction
+
+– We found our data in the UC Irvine machine learning Machine Learning Repository and filtered by health and medicine. [@andrasjanosi1989]
+
+– Our data was collected from clinical and noninvasive test results of 303 patients undergoing angiography at the Cleveland Clinic in Cleveland, Ohio in 1989.
+
+- Our research question was: *Do cholesterol levels differ significantly between patients with and without heart disease for both male and female patients?*
+
+We are interested in this topic because it gives us the opportunity to look at data that affects millions of Americans. Further, it helps us bring to light an important variable related to heart disease.
+
+## Data cleaning
+
+– Our data cleaning consisted of reading in a .data csv, assigning column names based off of information from [@andrasjanosi1989]. Then we assign variables like sex to male or female rather than 1 or 0. Next, to help with our question of interest, we changed the last heart disease variable from 1 or 0 to "Disease" or "No Disease".
+
+#### Librarying Tidyverse
+
+```{r}
+#| message: false
+#| warning: false
+
+library(tidyverse)
+```
+
+#### Reading In Data
+
+```{r}
+heartraw <- read.csv( #Only run this code chunk one time. 
+   "data/processed.cleveland.data",
+  header = FALSE,
+  na.strings = "?"
+)
+```
+
+#### Cleaning and Organizing data
+
+```{r}
+
+names(heartraw) <- c(
+  "Age",
+  "Sex",
+  "ChestPainType",
+  "RestingBP",
+  "Cholesterol",
+  "FastingBloodSugar",
+  "RestingECG",
+  "MaxHeartRate",
+  "ExerciseAngina",
+  "ST_Depression",
+  "ST_Slope",
+  "MajorVessels",
+  "Thalassemia",
+  "HeartDisease"
+)
+
+
+heartraw$Sex <- factor(
+  heartraw$Sex,
+  levels = c(0, 1),
+  labels = c("Female", "Male")
+)
+
+heartraw$FastingBloodSugar <- factor(
+  heartraw$FastingBloodSugar,
+  levels = c(0, 1),
+  labels = c("<=120 mg/dL", ">120 mg/dL")
+)
+
+heartraw$ExerciseAngina <- factor(
+  heartraw$ExerciseAngina,
+  levels = c(0, 1),
+  labels = c("No", "Yes")
+)
+
+
+
+```
+
+Changing binary Heart Disease variable to "Disease" or "No Disease".
+
+```{r}
+heart <- heartraw |>
+  mutate(HeartDisease = ifelse(HeartDisease == 0, "No Disease", "Disease"))
+glimpse(heart)
+```
+
+## Results
+
+We are going to run a two mean t-test to determine if cholesterol levels differ significantly for patients with and with out heart disease.
+
+### Summary Statistics
+
+```{r}
+#| message: false
+#| warning: false
+
+TestData <- heart|>
+  group_by(HeartDisease, Sex)|>
+  summarise(mean_col = mean(Cholesterol),
+            sd_col = sd(Cholesterol),
+            num_disease = n())
+glimpse(TestData)
+```
+
+Here is a visualization of both Disease and No Disease cholesterol levels for both sexes. 
+
+```{r}
+heart|>
+  ggplot(aes(x = HeartDisease, y = Cholesterol, fill = Sex))+
+  geom_boxplot() +
+  labs(
+    title = "Heart Disease vs. Cholesterol",
+    x = "Heart Disease",
+    y = "Cholesterol Level (mg/dL)",
+    fill = "Sex"
+  )
+```
+
+What's interesting is Females have higher median cholesterol levels than males in both categories. Moreover, Both males and females with heart disease have higher median cholesterol levels than their respective counterparts without heart disease.
+
+Our hypothesis are below.
+
+$H_o: \mu_H - \mu_L = 0$
+
+$H_a: \mu_H - \mu_L \neq 0$
+
+We set $\alpha = .05$. This will be our cut off point for our test statistic.
+
+Both of our counts for both $\mu_H$ and $\mu_L$ are above 30 we can assume them to be normally distributed on a sampling distribution.
+
+### T-test
+
+```{r}
+test <- t.test(Cholesterol ~ HeartDisease, #Running t-test
+               data = heart,
+               var.equal = FALSE)
+t_value <- unname(test$statistic)
+df <- unname(test$parameter) #Defining degrees of freedom
+t_critical <- qt(0.975, df) #creating x-cut points
+
+ ggplot(data.frame(t = c(-4, 4)), aes(x = t)) + #Creating a t-dist graph
+  stat_function(
+    fun = dt,
+    args = list(df = df)
+  ) +
+  geom_vline(
+    xintercept = c(-t_critical, t_critical), #Making two vertical x-cut lines
+    color = "red",
+    linetype = "dashed"
+  ) +
+  geom_vline(
+    xintercept = t_value, #Making test statistic lines
+    color = "blue",
+    linewidth = 1
+  ) +
+  labs(
+    title = "Two-Sample T-Test", #Labeling values
+    subtitle = "Cholesterol by Heart Disease Status",
+    x = "T-Statistic Values",
+    y = "Density"
+  ) +
+  theme_minimal()
+
+```
+
+### Conclusion
+
+There is insufficient statistical evidence to reject the null hypothesis. Based on this sample, we cannot conclude that there is a statistically significant difference in mean cholesterol levels between patients with and without heart disease. However, we found when comparing cholesterol levels across sexes on a bar chart, that Females had on average higher cholesterol levels for both Disease and No Disease.
+
+\newpage
+
+## Citations
+
+We used [@andrasjanosi1989] data from the UC Irvine data training set. Also, we also used [@detrano1989international] to better understand our data set.
