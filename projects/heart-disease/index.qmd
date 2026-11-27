@@ -7,6 +7,9 @@ format:
     code-tools: true
     toc: true
 author: Grayson Ehm & Cameron Flores
+categories:
+  - R
+  - Analytics
 bibliography: references.bib
 ---
 
