@@ -20,7 +20,7 @@ independent projects that allow me to explore the
 intersection of statistics, business, and software 
 development.
 
-[Explore My Work](projects.qmd){.btn}
+[Explore My Work](projects.qmd)
 
 
 ## Education
@@ -51,8 +51,8 @@ using Microsoft Excel.
 
 Throughout the experience I worked with executive personnel 
 to investigate product efficiency, areas of success, and 
-identified platform performance indicators with raw data consensually  
-provided by contracted customers.
+identified platform performance indicators with raw data consensually provided 
+by contracted customers.
 
 This experience introduced me to the practical application 
 of analytics within a professional environment and helped 
@@ -61,7 +61,7 @@ support business decisions.
 
 ## Independent Development
 
-One of my primary independent projects is XILAB, a soccer 
+One of my primary independent projects is XI-LAB, a soccer 
 analytics platform designed to explore how individual 
 player performance data can support tactical evaluation 
 and recruitment decisions.

@@ -7,11 +7,11 @@
     "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development.\nExplore My Work"
   },
   {
-    "objectID": "about.html#introduction",
-    "href": "about.html#introduction",
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
     "title": "About Me",
     "section": "",
-    "text": "I am an undergraduate student at North Carolina State University pursuing a Bachelor of Science in Statistics, with a strong interest in applying statistical methods and technology to real-world problems.\nMy interest in analytics stems from the ability to turn raw information into meaningful conclusions. I enjoy investigating relationships within data, understanding why certain patterns exist, and developing solutions that help individuals and organizations make more informed decisions.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development."
+    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development.\nExplore My Work"
   },
   {
     "objectID": "about.html#education",
@@ -25,14 +25,14 @@
     "href": "about.html#professional-experience",
     "title": "About Me",
     "section": "Professional Experience",
-    "text": "Professional Experience\n\nResearch Internship\nIn my previous seasonal internship, I gained experience organizing, interpreting, and analyzing data using Microsoft Excel.\nThroughout the experience I worked with executive personnel to investigate product efficiency, areas of success, and identified platform performance indicators with raw data consensually\nprovided by contracted customers.\nThis experience introduced me to the practical application of analytics within a professional environment and helped develop my interest in using quantitative information to support business decisions."
+    "text": "Professional Experience\n\nResearch Internship\nIn my previous seasonal internship, I gained experience organizing, interpreting, and analyzing data using Microsoft Excel.\nThroughout the experience I worked with executive personnel to investigate product efficiency, areas of success, and identified platform performance indicators with raw data consensually provided by contracted customers.\nThis experience introduced me to the practical application of analytics within a professional environment and helped develop my interest in using quantitative information to support business decisions."
   },
   {
     "objectID": "about.html#independent-development",
     "href": "about.html#independent-development",
     "title": "About Me",
     "section": "Independent Development",
-    "text": "Independent Development\nOne of my primary independent projects is XILAB, a soccer analytics platform designed to explore how individual player performance data can support tactical evaluation and recruitment decisions.\nThrough this project, I have gained experience developing data collection tools, organizing structured datasets, calculating performance metrics, and exploring statistical approaches to player evaluation.\nThis project reflects my broader interest in developing analytical solutions that extend beyond traditional classroom applications."
+    "text": "Independent Development\nOne of my primary independent projects is XI-LAB, a soccer analytics platform designed to explore how individual player performance data can support tactical evaluation and recruitment decisions.\nThrough this project, I have gained experience developing data collection tools, organizing structured datasets, calculating performance metrics, and exploring statistical approaches to player evaluation.\nThis project reflects my broader interest in developing analytical solutions that extend beyond traditional classroom applications."
   },
   {
     "objectID": "about.html#technical-skills",
@@ -130,7 +130,7 @@
     "href": "projects/XILAB/index.html#application-interface",
     "title": "XILAB — Soccer Analytics Platform",
     "section": "Application Interface",
-    "text": "Application Interface\n\n\n\nXILAB Match Tracker"
+    "text": "Application Interface\n\n\n\nXI-LAB Match Tracker\n\n\n\n\n\nXI-LAB Player Database\n\n\n\n\n\nXI-LAB Player Finder\n\n\n\n\n\nXI-LAB"
   },
   {
     "objectID": "contact.html",
@@ -189,13 +189,6 @@
     "text": "Applying statistical inference, hypothesis testing, and statistical modeling to investigate relationships, identify patterns, and evaluate uncertainty within raw data.\n\n\n\nExploring how data can be used to evaluate business performance, identify growth opportunities, and support strategic decision-making.\n\n\n\nDeveloping analytical tools that improve data collection, automate workflows, and transform raw information into accessible insights."
   },
   {
-    "objectID": "index.html#turning-data-into-meaningful-decisions",
-    "href": "index.html#turning-data-into-meaningful-decisions",
-    "title": "Cameron Flores",
-    "section": "",
-    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and software development.\nMy work focuses on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am particularly interested in applying analytical methods to solve real-world problems and support data-driven decision-making.\nExplore My Work Get in Touch"
-  },
-  {
     "objectID": "index.html#areas-of-focus",
     "href": "index.html#areas-of-focus",
     "title": "Cameron Flores",
@@ -208,19 +201,5 @@
     "title": "Cameron Flores",
     "section": "Let’s Connect",
     "text": "Let’s Connect\nI am interested in internship opportunities, freelance analytical projects, and professional collaboration.\nContact Me"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Cameron Flores",
-    "section": "",
-    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nExplore My Work Get in Touch"
-  },
-  {
-    "objectID": "about.html#about-me",
-    "href": "about.html#about-me",
-    "title": "About Me",
-    "section": "",
-    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development.\nExplore My Work"
   }
 ]

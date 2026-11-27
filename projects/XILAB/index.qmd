@@ -49,9 +49,22 @@ This project is currently under development.
 
 ## Application Interface
 
-![XILAB Match Tracker](UIPhotos/MatchTracker.png)
+![XI-LAB Match Tracker](UIPhotos/MatchTracker.png)
 
-![XILAB Player Database](UIPhotos/PlayerDatabase.png)
-![XILAB Player Finder](UIPhotos/PlayerFinder.png)
-![XILAB](UIPhotos/StartingGen.png)
+
+
+
+![XI-LAB Player Database](UIPhotos/PlayerDatabase.png)
+
+
+
+
+
+![XI-LAB Player Finder](UIPhotos/PlayerFinder.png)
+
+
+
+
+
+![XI-LAB](UIPhotos/StartingGen.png)
 
