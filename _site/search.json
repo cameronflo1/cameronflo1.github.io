@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A statistical investigation into the relationship between cholesterol levels and heart disease.\nTools: R, RStudio, Quarto\nMethods: Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.\nView Full Analysis"
+  },
+  {
+    "objectID": "projects.html#statistical-analysis",
+    "href": "projects.html#statistical-analysis",
+    "title": "Projects",
+    "section": "",
+    "text": "A statistical investigation into the relationship between cholesterol levels and heart disease.\nTools: R, RStudio, Quarto\nMethods: Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.\nView Full Analysis"
+  },
+  {
+    "objectID": "projects.html#software-development",
+    "href": "projects.html#software-development",
+    "title": "Projects",
+    "section": "Software Development",
+    "text": "Software Development\n\nXILAB\nAn independent soccer analytics and player recruitment platform currently under development."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "contact",
+    "section": "",
+    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub"
+  },
+  {
+    "objectID": "contact.html#professional-inquiries",
+    "href": "contact.html#professional-inquiries",
+    "title": "contact",
+    "section": "",
+    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub"
+  },
+  {
+    "objectID": "projects/heart-disease/index.html",
+    "href": "projects/heart-disease/index.html",
+    "title": "Cholesterol and Heart Disease",
+    "section": "",
+    "text": "– We found our data in the UC Irvine machine learning Machine Learning Repository and filtered by health and medicine. (Andras Janosi 1989)\n– Our data was collected from clinical and noninvasive test results of 303 patients undergoing angiography at the Cleveland Clinic in Cleveland, Ohio in 1989.\n\nOur research question was: Do cholesterol levels differ significantly between patients with and without heart disease for both male and female patients?\n\nWe are interested in this topic because it gives us the opportunity to look at data that affects millions of Americans. Further, it helps us bring to light an important variable related to heart disease."
+  },
+  {
+    "objectID": "projects/heart-disease/index.html#introduction",
+    "href": "projects/heart-disease/index.html#introduction",
+    "title": "Cholesterol and Heart Disease",
+    "section": "",
+    "text": "– We found our data in the UC Irvine machine learning Machine Learning Repository and filtered by health and medicine. (Andras Janosi 1989)\n– Our data was collected from clinical and noninvasive test results of 303 patients undergoing angiography at the Cleveland Clinic in Cleveland, Ohio in 1989.\n\nOur research question was: Do cholesterol levels differ significantly between patients with and without heart disease for both male and female patients?\n\nWe are interested in this topic because it gives us the opportunity to look at data that affects millions of Americans. Further, it helps us bring to light an important variable related to heart disease."
+  },
+  {
+    "objectID": "projects/heart-disease/index.html#data-cleaning",
+    "href": "projects/heart-disease/index.html#data-cleaning",
+    "title": "Cholesterol and Heart Disease",
+    "section": "Data cleaning",
+    "text": "Data cleaning\n– Our data cleaning consisted of reading in a .data csv, assigning column names based off of information from (Andras Janosi 1989). Then we assign variables like sex to male or female rather than 1 or 0. Next, to help with our question of interest, we changed the last heart disease variable from 1 or 0 to “Disease” or “No Disease”.\n\nLibrarying Tidyverse\n\n\nCode\nlibrary(tidyverse)\n\n\n\n\nReading In Data\n\n\nCode\nheartraw &lt;- read.csv( #Only run this code chunk one time. \n   \"PublicData/processed.cleveland.data\",\n  header = FALSE,\n  na.strings = \"?\"\n)\n\n\n\n\nCleaning and Organizing data\n\n\nCode\nnames(heartraw) &lt;- c(\n  \"Age\",\n  \"Sex\",\n  \"ChestPainType\",\n  \"RestingBP\",\n  \"Cholesterol\",\n  \"FastingBloodSugar\",\n  \"RestingECG\",\n  \"MaxHeartRate\",\n  \"ExerciseAngina\",\n  \"ST_Depression\",\n  \"ST_Slope\",\n  \"MajorVessels\",\n  \"Thalassemia\",\n  \"HeartDisease\"\n)\n\n\nheartraw$Sex &lt;- factor(\n  heartraw$Sex,\n  levels = c(0, 1),\n  labels = c(\"Female\", \"Male\")\n)\n\nheartraw$FastingBloodSugar &lt;- factor(\n  heartraw$FastingBloodSugar,\n  levels = c(0, 1),\n  labels = c(\"&lt;=120 mg/dL\", \"&gt;120 mg/dL\")\n)\n\nheartraw$ExerciseAngina &lt;- factor(\n  heartraw$ExerciseAngina,\n  levels = c(0, 1),\n  labels = c(\"No\", \"Yes\")\n)\n\n\nChanging binary Heart Disease variable to “Disease” or “No Disease”.\n\n\nCode\nheart &lt;- heartraw |&gt;\n  mutate(HeartDisease = ifelse(HeartDisease == 0, \"No Disease\", \"Disease\"))\nglimpse(heart)\n\n\nRows: 303\nColumns: 14\n$ Age               &lt;dbl&gt; 63, 67, 67, 37, 41, 56, 62, 57, 63, 53, 57, 56, 56, …\n$ Sex               &lt;fct&gt; Male, Male, Male, Male, Female, Male, Female, Female…\n$ ChestPainType     &lt;dbl&gt; 1, 4, 4, 3, 2, 2, 4, 4, 4, 4, 4, 2, 3, 2, 3, 3, 2, 4…\n$ RestingBP         &lt;dbl&gt; 145, 160, 120, 130, 130, 120, 140, 120, 130, 140, 14…\n$ Cholesterol       &lt;dbl&gt; 233, 286, 229, 250, 204, 236, 268, 354, 254, 203, 19…\n$ FastingBloodSugar &lt;fct&gt; &gt;120 mg/dL, &lt;=120 mg/dL, &lt;=120 mg/dL, &lt;=120 mg/dL, &lt;…\n$ RestingECG        &lt;dbl&gt; 2, 2, 2, 0, 2, 0, 2, 0, 2, 2, 0, 2, 2, 0, 0, 0, 0, 0…\n$ MaxHeartRate      &lt;dbl&gt; 150, 108, 129, 187, 172, 178, 160, 163, 147, 155, 14…\n$ ExerciseAngina    &lt;fct&gt; No, Yes, Yes, No, No, No, No, Yes, No, Yes, No, No, …\n$ ST_Depression     &lt;dbl&gt; 2.3, 1.5, 2.6, 3.5, 1.4, 0.8, 3.6, 0.6, 1.4, 3.1, 0.…\n$ ST_Slope          &lt;dbl&gt; 3, 2, 2, 3, 1, 1, 3, 1, 2, 3, 2, 2, 2, 1, 1, 1, 3, 1…\n$ MajorVessels      &lt;dbl&gt; 0, 3, 2, 0, 0, 0, 2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0…\n$ Thalassemia       &lt;dbl&gt; 6, 3, 7, 3, 3, 3, 3, 3, 7, 7, 6, 3, 6, 7, 7, 3, 7, 3…\n$ HeartDisease      &lt;chr&gt; \"No Disease\", \"Disease\", \"Disease\", \"No Disease\", \"N…"
+  },
+  {
+    "objectID": "projects/heart-disease/index.html#results",
+    "href": "projects/heart-disease/index.html#results",
+    "title": "Cholesterol and Heart Disease",
+    "section": "Results",
+    "text": "Results\nWe are going to run a two mean t-test to determine if cholesterol levels differ significantly for patients with and with out heart disease.\n\nSummary Statistics\n\n\nCode\nTestData &lt;- heart|&gt;\n  group_by(HeartDisease, Sex)|&gt;\n  summarise(mean_col = mean(Cholesterol),\n            sd_col = sd(Cholesterol),\n            num_disease = n())\nglimpse(TestData)\n\n\nRows: 4\nColumns: 5\nGroups: HeartDisease [2]\n$ HeartDisease &lt;chr&gt; \"Disease\", \"Disease\", \"No Disease\", \"No Disease\"\n$ Sex          &lt;fct&gt; Female, Male, Female, Male\n$ mean_col     &lt;dbl&gt; 276.1600, 246.0614, 256.7500, 231.5978\n$ sd_col       &lt;dbl&gt; 59.88439, 45.43911, 66.21620, 37.64089\n$ num_disease  &lt;int&gt; 25, 114, 72, 92\n\n\nHere is a visualization of both Disease and No Disease cholesterol levels for both sexes.\n\n\nCode\nheart|&gt;\n  ggplot(aes(x = HeartDisease, y = Cholesterol, fill = Sex))+\n  geom_boxplot() +\n  labs(\n    title = \"Heart Disease vs. Cholesterol\",\n    x = \"Heart Disease\",\n    y = \"Cholesterol Level (mg/dL)\",\n    fill = \"Sex\"\n  )\n\n\n\n\n\n\n\n\n\nWhat’s interesting is Females have higher median cholesterol levels than males in both categories. Moreover, Both males and females with heart disease have higher median cholesterol levels than their respective counterparts without heart disease.\nOur hypothesis are below.\n\\(H_o: \\mu_H - \\mu_L = 0\\)\n\\(H_a: \\mu_H - \\mu_L \\neq 0\\)\nWe set \\(\\alpha = .05\\). This will be our cut off point for our test statistic.\nBoth of our counts for both \\(\\mu_H\\) and \\(\\mu_L\\) are above 30 we can assume them to be normally distributed on a sampling distribution.\n\n\nT-test\n\n\nCode\ntest &lt;- t.test(Cholesterol ~ HeartDisease, #Running t-test\n               data = heart,\n               var.equal = FALSE)\nt_value &lt;- unname(test$statistic)\ndf &lt;- unname(test$parameter) #Defining degrees of freedom\nt_critical &lt;- qt(0.975, df) #creating x-cut points\n\n ggplot(data.frame(t = c(-4, 4)), aes(x = t)) + #Creating a t-dist graph\n  stat_function(\n    fun = dt,\n    args = list(df = df)\n  ) +\n  geom_vline(\n    xintercept = c(-t_critical, t_critical), #Making two vertical x-cut lines\n    color = \"red\",\n    linetype = \"dashed\"\n  ) +\n  geom_vline(\n    xintercept = t_value, #Making test statistic lines\n    color = \"blue\",\n    linewidth = 1\n  ) +\n  labs(\n    title = \"Two-Sample T-Test\", #Labeling values\n    subtitle = \"Cholesterol by Heart Disease Status\",\n    x = \"T-Statistic Values\",\n    y = \"Density\"\n  ) +\n  theme_minimal()\n\n\n\n\n\n\n\n\n\n\n\nConclusion\nThere is insufficient statistical evidence to reject the null hypothesis. Based on this sample, we cannot conclude that there is a statistically significant difference in mean cholesterol levels between patients with and without heart disease. However, we found when comparing cholesterol levels across sexes on a bar chart, that Females had on average higher cholesterol levels for both Disease and No Disease."
+  },
+  {
+    "objectID": "projects/heart-disease/index.html#citations",
+    "href": "projects/heart-disease/index.html#citations",
+    "title": "Cholesterol and Heart Disease",
+    "section": "Citations",
+    "text": "Citations\nWe used (Andras Janosi 1989) data from the UC Irvine data training set. Also, we also used (Detrano et al. 1989) to better understand our data set."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cameron Flores | Analytics Portfolio",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  }
+]
