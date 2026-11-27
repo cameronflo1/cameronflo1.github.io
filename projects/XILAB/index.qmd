@@ -1,0 +1,48 @@
+---
+title: "XILAB — Soccer Analytics Platform"
+description: "An independent software project exploring player performance analysis and data-driven recruitment."
+author: "Cameron Flores"
+categories:
+  - Python
+  - R
+  - Sports Analytics
+  - Software Development
+toc: true
+---
+
+## Project Overview
+
+XILAB is an independent software development project
+focused on using player performance data to support
+soccer analysis and recruitment.
+
+## Problem Statement
+
+Soccer coaches and recruiters need accessible tools
+for evaluating individual player performance and
+identifying players who fit specific tactical systems.
+
+## Project Objectives
+
+- Develop a structured player data collection system.
+- Automate the calculation of player performance metrics.
+- Analyze individual player strengths and weaknesses.
+- Develop a weighted player recommendation engine.
+- Explore formation-based player selection.
+
+## Technical Approach
+
+The project explores Python-based data collection,
+statistical analysis using R, and weighted player
+evaluation models.
+
+## Development Status
+
+This project is currently under development.
+
+## Future Development
+
+- Formation-based player recommendations
+- Player comparison dashboards
+- Tactical compatibility analysis
+- Automated film analysis
