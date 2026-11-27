@@ -2,9 +2,72 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About Me",
     "section": "",
-    "text": "About this site"
+    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development.\nExplore My Work"
+  },
+  {
+    "objectID": "about.html#introduction",
+    "href": "about.html#introduction",
+    "title": "About Me",
+    "section": "",
+    "text": "I am an undergraduate student at North Carolina State University pursuing a Bachelor of Science in Statistics, with a strong interest in applying statistical methods and technology to real-world problems.\nMy interest in analytics stems from the ability to turn raw information into meaningful conclusions. I enjoy investigating relationships within data, understanding why certain patterns exist, and developing solutions that help individuals and organizations make more informed decisions.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nNorth Carolina State University\nPursuing Bachelor of Science in Statistics\nExpected Graduation: Fall 2029\nAcademic areas of study and interest:\n\nProbability and statistical inference\nHypothesis testing and confidence intervals\nRegression analysis\nStatistical programming\nExploratory data analysis\nData visualization\nMathematical modeling"
+  },
+  {
+    "objectID": "about.html#professional-experience",
+    "href": "about.html#professional-experience",
+    "title": "About Me",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nResearch Internship\nIn my previous seasonal internship, I gained experience organizing, interpreting, and analyzing data using Microsoft Excel.\nThroughout the experience I worked with executive personnel to investigate product efficiency, areas of success, and identified platform performance indicators with raw data consensually\nprovided by contracted customers.\nThis experience introduced me to the practical application of analytics within a professional environment and helped develop my interest in using quantitative information to support business decisions."
+  },
+  {
+    "objectID": "about.html#independent-development",
+    "href": "about.html#independent-development",
+    "title": "About Me",
+    "section": "Independent Development",
+    "text": "Independent Development\nOne of my primary independent projects is XILAB, a soccer analytics platform designed to explore how individual player performance data can support tactical evaluation and recruitment decisions.\nThrough this project, I have gained experience developing data collection tools, organizing structured datasets, calculating performance metrics, and exploring statistical approaches to player evaluation.\nThis project reflects my broader interest in developing analytical solutions that extend beyond traditional classroom applications."
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n\n\n\n\n\n\nArea\nTools and Methods\n\n\n\n\nProgramming\nR, Python\n\n\nData Analysis\nRStudio, Microsoft Excel\n\n\nStatistical Methods\nHypothesis testing, confidence intervals, ANOVA, linear regression\n\n\nData Manipulation\ndplyr, tidyverse, data cleaning and transformation\n\n\nData Visualization\nggplot2, exploratory visualization\n\n\nDevelopment Tools\nGit, GitHub, VS Code\n\n\nTechnical Documentation\nQuarto, LaTeX, Overleaf"
+  },
+  {
+    "objectID": "about.html#currently-developing",
+    "href": "about.html#currently-developing",
+    "title": "About Me",
+    "section": "Currently Developing",
+    "text": "Currently Developing\nI am continuously expanding my technical knowledge, with a particular focus on:\n\nSQL and relational databases\nPredictive statistical modeling\nMultiple and logistic regression\nBusiness intelligence and dashboard development\nData engineering and automated workflows\nMachine learning applications"
+  },
+  {
+    "objectID": "about.html#my-approach-to-analytics",
+    "href": "about.html#my-approach-to-analytics",
+    "title": "About Me",
+    "section": "My Approach to Analytics",
+    "text": "My Approach to Analytics\nI believe effective analytics begins with understanding the problem rather than immediately selecting a statistical method.\nMy approach involves identifying meaningful questions, collecting and preparing relevant data, selecting appropriate analytical techniques, evaluating the reliability of the results, and communicating conclusions in a way that supports practical decision-making.\nI am particularly interested in bridging the gap between technical statistical analysis and its practical application within businesses and organizations."
+  },
+  {
+    "objectID": "about.html#career-objectives",
+    "href": "about.html#career-objectives",
+    "title": "About Me",
+    "section": "Career Objectives",
+    "text": "Career Objectives\nMy goal is to develop a career at the intersection of applied statistics, business analytics, and technology.\nI am interested in opportunities that allow me to expand my technical abilities, work with complex datasets, and contribute to meaningful analytical solutions.\nI am also exploring independent and freelance analytical work as a way to apply my skills outside the classroom and gain experience solving real-world problems."
+  },
+  {
+    "objectID": "about.html#connect-with-me",
+    "href": "about.html#connect-with-me",
+    "title": "About Me",
+    "section": "Connect With Me",
+    "text": "Connect With Me\nGitHub\nView My Projects\nContact Me"
   },
   {
     "objectID": "projects.html",
@@ -74,14 +137,14 @@
     "href": "contact.html",
     "title": "contact",
     "section": "",
-    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub"
+    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub\nBusiness Inquiries: cameronflores2008@gmail.com\nEducational Research: ccflore2@ncsu.edu"
   },
   {
     "objectID": "contact.html#professional-inquiries",
     "href": "contact.html#professional-inquiries",
     "title": "contact",
     "section": "",
-    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub"
+    "text": "Open to internship opportunities, analytical projects, and professional collaboration.\nGitHub\nBusiness Inquiries: cameronflores2008@gmail.com\nEducational Research: ccflore2@ncsu.edu"
   },
   {
     "objectID": "projects/heart-disease/index.html",
@@ -121,8 +184,43 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Cameron Flores | Analytics Portfolio",
+    "title": "Cameron Flores",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Applying statistical inference, hypothesis testing, and statistical modeling to investigate relationships, identify patterns, and evaluate uncertainty within raw data.\n\n\n\nExploring how data can be used to evaluate business performance, identify growth opportunities, and support strategic decision-making.\n\n\n\nDeveloping analytical tools that improve data collection, automate workflows, and transform raw information into accessible insights."
+  },
+  {
+    "objectID": "index.html#turning-data-into-meaningful-decisions",
+    "href": "index.html#turning-data-into-meaningful-decisions",
+    "title": "Cameron Flores",
+    "section": "",
+    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and software development.\nMy work focuses on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am particularly interested in applying analytical methods to solve real-world problems and support data-driven decision-making.\nExplore My Work Get in Touch"
+  },
+  {
+    "objectID": "index.html#areas-of-focus",
+    "href": "index.html#areas-of-focus",
+    "title": "Cameron Flores",
+    "section": "",
+    "text": "Applying statistical inference, hypothesis testing, and statistical modeling to investigate relationships, identify patterns, and evaluate uncertainty within raw data.\n\n\n\nExploring how data can be used to evaluate business performance, identify growth opportunities, and support strategic decision-making.\n\n\n\nDeveloping analytical tools that improve data collection, automate workflows, and transform raw information into accessible insights."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Cameron Flores",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nI am interested in internship opportunities, freelance analytical projects, and professional collaboration.\nContact Me"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Cameron Flores",
+    "section": "",
+    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nExplore My Work Get in Touch"
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a Statistics undergraduate at North Carolina State University with an interest in applied statistics, business analytics, predictive modeling, and business development.\nMy work so far has primarily focused on transforming complex data into meaningful insights through statistical analysis, programming, and data visualization. I am especially interested in applying analytical methods to solve real-world problems and provide actionable insights.\nBeyond my academic coursework, I actively pursue independent projects that allow me to explore the intersection of statistics, business, and software development.\nExplore My Work"
   }
 ]

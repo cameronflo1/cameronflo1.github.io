@@ -1,25 +1,8 @@
 ---
 title: "Cameron Flores"
-subtitle: "Statistics | Data Analytics | Software Development"
+subtitle: "Statistics | Data Analytics"
 toc: false
 page-layout: full
----
-
-## Turning Data Into Meaningful Decisions
-
-I am a Statistics undergraduate at North Carolina State 
-University with an interest in applied statistics, business 
-analytics, predictive modeling, and software development.
-
-My work focuses on transforming complex data into meaningful 
-insights through statistical analysis, programming, and 
-data visualization. I am particularly interested in applying 
-analytical methods to solve real-world problems and support 
-data-driven decision-making.
-
-[Explore My Work](projects.qmd){.btn .btn-primary}
-[Get in Touch](contact.qmd){.btn .btn-outline-primary}
-
 ---
 
 ## Areas of Focus
@@ -28,7 +11,7 @@ data-driven decision-making.
 
 Applying statistical inference, hypothesis testing, and 
 statistical modeling to investigate relationships, identify 
-patterns, and evaluate uncertainty within data.
+patterns, and evaluate uncertainty within raw data.
 
 ### Business Analytics
 
@@ -36,7 +19,7 @@ Exploring how data can be used to evaluate business
 performance, identify growth opportunities, and support 
 strategic decision-making.
 
-### Software Development
+### Software Development & Business Development
 
 Developing analytical tools that improve data collection, 
 automate workflows, and transform raw information into 

@@ -4,24 +4,24 @@ subtitle: "Education, Experience, and Professional Interests"
 toc: true
 ---
 
-## Introduction
+## About me
 
-I am an undergraduate student at North Carolina State 
-University pursuing a Bachelor of Science in Statistics, 
-with a strong interest in applying statistical methods 
-and technology to real-world problems.
+I am a Statistics undergraduate at North Carolina State 
+University with an interest in applied statistics, business 
+analytics, predictive modeling, and business development.
 
-My interest in analytics stems from the ability to turn 
-raw information into meaningful conclusions. I enjoy 
-investigating relationships within data, understanding 
-why certain patterns exist, and developing solutions 
-that help individuals and organizations make more 
-informed decisions.
+My work so far has primarily focused on transforming complex data into meaningful 
+insights through statistical analysis, programming, and 
+data visualization. I am especially interested in applying 
+analytical methods to solve real-world problems and provide actionable insights.
 
 Beyond my academic coursework, I actively pursue 
 independent projects that allow me to explore the 
 intersection of statistics, business, and software 
 development.
+
+[Explore My Work](projects.qmd){.btn}
+
 
 ## Education
 
@@ -43,11 +43,16 @@ Academic areas of study and interest:
 
 ## Professional Experience
 
-### Market Research Internship
+### Research Internship
 
-Through my previous market research internship, I gained 
+In my previous seasonal internship, I gained 
 experience organizing, interpreting, and analyzing data 
 using Microsoft Excel.
+
+Throughout the experience I worked with executive personnel 
+to investigate product efficiency, areas of success, and 
+identified platform performance indicators with raw data consensually  
+provided by contracted customers.
 
 This experience introduced me to the practical application 
 of analytics within a professional environment and helped 

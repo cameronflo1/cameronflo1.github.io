@@ -11,5 +11,4 @@ page-layout: full
 toc: false
 ---
 
-A collection of my work in statistical analysis,
-business analytics, programming, and independent research.
+A collection of my work in statistical analysis, business analytics, programming, and independent research.
