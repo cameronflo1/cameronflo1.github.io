@@ -1,21 +1,15 @@
 ---
 title: "Projects"
+listing:
+  contents: "projects/*/index.qmd"
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort-ui: true
+  filter-ui: true
+page-layout: full
+toc: false
 ---
 
-## Statistical Analysis
-
-### Cholesterol and Heart Disease
-
-A statistical investigation into the relationship between cholesterol levels and heart disease.
-
-**Tools:** R, RStudio, Quarto
-
-**Methods:** Exploratory data analysis, hypothesis testing, confidence intervals, and data visualization.
-
-[View Full Analysis](projects/heart-disease/index.qmd)
-
-## Software Development
-
-### XILAB
-
-An independent soccer analytics and player recruitment platform currently under development.
+A collection of my work in statistical analysis,
+business analytics, programming, and independent research.

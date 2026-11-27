@@ -28,6 +28,62 @@
     "text": "Software Development\n\nXILAB\nAn independent soccer analytics and player recruitment platform currently under development."
   },
   {
+    "objectID": "projects/XILAB/index.html",
+    "href": "projects/XILAB/index.html",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "",
+    "text": "XILAB is an independent software development project focused on using player performance data to support soccer analysis and recruitment."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#project-overview",
+    "href": "projects/XILAB/index.html#project-overview",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "",
+    "text": "XILAB is an independent software development project focused on using player performance data to support soccer analysis and recruitment."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#problem-statement",
+    "href": "projects/XILAB/index.html#problem-statement",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Problem Statement",
+    "text": "Problem Statement\nSoccer coaches and recruiters need accessible tools for evaluating individual player performance and identifying players who fit specific tactical systems."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#project-objectives",
+    "href": "projects/XILAB/index.html#project-objectives",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Project Objectives",
+    "text": "Project Objectives\n\nDevelop a structured player data collection system.\nAutomate the calculation of player performance metrics.\nAnalyze individual player strengths and weaknesses.\nDevelop a weighted player recommendation engine.\nExplore formation-based player selection."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#technical-approach",
+    "href": "projects/XILAB/index.html#technical-approach",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Technical Approach",
+    "text": "Technical Approach\nThe project explores Python-based data collection, statistical analysis using R, and weighted player evaluation models."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#development-status",
+    "href": "projects/XILAB/index.html#development-status",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Development Status",
+    "text": "Development Status\nThis project is currently under development."
+  },
+  {
+    "objectID": "projects/XILAB/index.html#future-development",
+    "href": "projects/XILAB/index.html#future-development",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Future Development",
+    "text": "Future Development\n\nFormation-based player recommendations\nPlayer comparison dashboards\nTactical compatibility analysis\nAutomated film analysis"
+  },
+  {
+    "objectID": "projects/XILAB/index.html#application-interface",
+    "href": "projects/XILAB/index.html#application-interface",
+    "title": "XILAB — Soccer Analytics Platform",
+    "section": "Application Interface",
+    "text": "Application Interface\n\n\n\nXILAB Match Tracker"
+  },
+  {
     "objectID": "contact.html",
     "href": "contact.html",
     "title": "contact",
