@@ -1,5 +1,133 @@
 ---
-title: "About"
+title: "About Me"
+subtitle: "Education, Experience, and Professional Interests"
+toc: true
 ---
 
-About this site
+## Introduction
+
+I am an undergraduate student at North Carolina State 
+University pursuing a Bachelor of Science in Statistics, 
+with a strong interest in applying statistical methods 
+and technology to real-world problems.
+
+My interest in analytics stems from the ability to turn 
+raw information into meaningful conclusions. I enjoy 
+investigating relationships within data, understanding 
+why certain patterns exist, and developing solutions 
+that help individuals and organizations make more 
+informed decisions.
+
+Beyond my academic coursework, I actively pursue 
+independent projects that allow me to explore the 
+intersection of statistics, business, and software 
+development.
+
+## Education
+
+### North Carolina State University
+
+**Pursuing Bachelor of Science in Statistics**
+
+Expected Graduation: Fall 2029
+
+Academic areas of study and interest:
+
+- Probability and statistical inference
+- Hypothesis testing and confidence intervals
+- Regression analysis
+- Statistical programming
+- Exploratory data analysis
+- Data visualization
+- Mathematical modeling
+
+## Professional Experience
+
+### Market Research Internship
+
+Through my previous market research internship, I gained 
+experience organizing, interpreting, and analyzing data 
+using Microsoft Excel.
+
+This experience introduced me to the practical application 
+of analytics within a professional environment and helped 
+develop my interest in using quantitative information to 
+support business decisions.
+
+## Independent Development
+
+One of my primary independent projects is XILAB, a soccer 
+analytics platform designed to explore how individual 
+player performance data can support tactical evaluation 
+and recruitment decisions.
+
+Through this project, I have gained experience developing 
+data collection tools, organizing structured datasets, 
+calculating performance metrics, and exploring statistical 
+approaches to player evaluation.
+
+This project reflects my broader interest in developing 
+analytical solutions that extend beyond traditional 
+classroom applications.
+
+## Technical Skills
+
+| Area | Tools and Methods |
+|:---|:---|
+| Programming | R, Python |
+| Data Analysis | RStudio, Microsoft Excel |
+| Statistical Methods | Hypothesis testing, confidence intervals, ANOVA, linear regression |
+| Data Manipulation | dplyr, tidyverse, data cleaning and transformation |
+| Data Visualization | ggplot2, exploratory visualization |
+| Development Tools | Git, GitHub, VS Code |
+| Technical Documentation | Quarto, LaTeX, Overleaf |
+
+## Currently Developing
+
+I am continuously expanding my technical knowledge, with 
+a particular focus on:
+
+- SQL and relational databases
+- Predictive statistical modeling
+- Multiple and logistic regression
+- Business intelligence and dashboard development
+- Data engineering and automated workflows
+- Machine learning applications
+
+## My Approach to Analytics
+
+I believe effective analytics begins with understanding 
+the problem rather than immediately selecting a statistical 
+method.
+
+My approach involves identifying meaningful questions, 
+collecting and preparing relevant data, selecting appropriate 
+analytical techniques, evaluating the reliability of the 
+results, and communicating conclusions in a way that 
+supports practical decision-making.
+
+I am particularly interested in bridging the gap between 
+technical statistical analysis and its practical application 
+within businesses and organizations.
+
+## Career Objectives
+
+My goal is to develop a career at the intersection of 
+applied statistics, business analytics, and technology.
+
+I am interested in opportunities that allow me to expand 
+my technical abilities, work with complex datasets, and 
+contribute to meaningful analytical solutions.
+
+I am also exploring independent and freelance analytical 
+work as a way to apply my skills outside the classroom 
+and gain experience solving real-world problems.
+
+## Connect With Me
+
+[GitHub](https://github.com/cameronflo1)
+
+[View My Projects](projects.qmd)
+
+[Contact Me](contact.qmd)
+
