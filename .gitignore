@@ -1,7 +1,17 @@
-.Rproj.user
+# RStudio files
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
 
+# Quarto generated files
 /.quarto/
+/_site/
 **/*.quarto_ipynb
+
+# macOS system files
+.DS_Store
+
+# Environment variables and credentials
+.env
+.env.local
